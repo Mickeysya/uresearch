@@ -10,8 +10,10 @@ and the rest sit directly here.
 
 Laravel 12 · PHP 8.2+ · MySQL 8.4 (Docker) · Blade · Chart.js (`public/js`) · Dompdf
 
-MySQL, phpMyAdmin and Mailpit run in Docker; Laravel runs on the host via
-`php artisan serve`. `setup.sh` does first-time setup.
+Everything runs in Docker via Laravel Sail (app, queue worker, scheduler,
+MySQL, Redis, phpMyAdmin, Mailpit); `setup.sh` does first-time setup. Windows
+users can instead run natively with Herd — see `docs/windows-native.md`. Keep
+new tooling cross-platform (composer scripts, not bash-only).
 
 ## The one thing to understand
 
@@ -110,6 +112,7 @@ Also: do not commit on `main`. Branch first.
 | `README.md` | setup, test accounts, commands |
 | `docs/test-accounts.md` | every seeded login, by role, with department and supervisor |
 | `sync.sh` | run it after any `git pull` or branch switch; `--check` to dry-run |
+| `docs/windows-native.md` | native Windows setup (Herd, no Docker) |
 | `TODO.md` | what is built, what is not, and the agreed order of work |
 | `docs/architecture.md` | layers, engine, data model |
 | `docs/adding-a-module.md` | full worked example |

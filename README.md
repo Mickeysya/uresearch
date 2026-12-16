@@ -40,6 +40,9 @@ Restart**. Close and reopen your terminal.
 
 **macOS / Linux:** Docker Desktop, or Docker Engine + the compose plugin.
 
+**Windows without Docker or WSL:** skip this section and follow
+[`docs/windows-native.md`](docs/windows-native.md) instead.
+
 Check it worked:
 
 ```bash
@@ -494,6 +497,7 @@ Everything else is Sail:
 | [`docs/migration-from-legacy.md`](docs/migration-from-legacy.md) | what changed from the raw-PHP version and why |
 | [`docs/email-service-integration.md`](docs/email-service-integration.md) | Mailpit in development, and what real SMTP needs |
 | [`docs/tech-stack-and-architecture-report.md`](docs/tech-stack-and-architecture-report.md) | the stack and architecture write-up for the FYP report |
+| [`docs/windows-native.md`](docs/windows-native.md) | running on Windows with Herd, no Docker or WSL |
 | [`docs/scope/`](docs/scope/) | the FYP scope documents |
 
 ## Working with Claude Code
