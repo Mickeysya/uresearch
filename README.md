@@ -30,7 +30,17 @@ Supervisor: Dr. Savita K. Sugathan · Examiner: Dr. Helmi B Mohd Rais
 
 ## First-time setup
 
-You only need Docker to run this project! The web server, queue workers, database, and all other services run entirely in containers.
+Pick one of three ways to run it. All three give you the same app and the same
+test accounts.
+
+| Path | You need | Guide |
+|---|---|---|
+| **Docker + WSL/Linux shell** (recommended) | Git, Docker Desktop with WSL integration (or Docker Engine on Linux/macOS), ~6 GB free RAM | this section |
+| **Docker from PowerShell** (no WSL shell) | Git, Docker Desktop | [`docs/windows-native.md`](docs/windows-native.md#option-b-docker-desktop-from-powershell) |
+| **Windows native** (no Docker) | Git, Laravel Herd, MySQL 8.4, Mailpit | [`docs/windows-native.md`](docs/windows-native.md#option-a-native-with-herd) |
+
+On the recommended path you only need Docker. The web server, queue worker,
+database and every other service run in containers.
 
 ### 1. Install Docker
 
@@ -40,8 +50,8 @@ Restart**. Close and reopen your terminal.
 
 **macOS / Linux:** Docker Desktop, or Docker Engine + the compose plugin.
 
-**Windows without Docker or WSL:** skip this section and follow
-[`docs/windows-native.md`](docs/windows-native.md) instead.
+**Windows without a WSL shell, or without Docker at all:** skip this section
+and follow [`docs/windows-native.md`](docs/windows-native.md) instead.
 
 Check it worked:
 
@@ -497,7 +507,7 @@ Everything else is Sail:
 | [`docs/migration-from-legacy.md`](docs/migration-from-legacy.md) | what changed from the raw-PHP version and why |
 | [`docs/email-service-integration.md`](docs/email-service-integration.md) | Mailpit in development, and what real SMTP needs |
 | [`docs/tech-stack-and-architecture-report.md`](docs/tech-stack-and-architecture-report.md) | the stack and architecture write-up for the FYP report |
-| [`docs/windows-native.md`](docs/windows-native.md) | running on Windows with Herd, no Docker or WSL |
+| [`docs/windows-native.md`](docs/windows-native.md) | running on Windows without a WSL shell: Docker from PowerShell, or natively with Herd |
 | [`docs/scope/`](docs/scope/) | the FYP scope documents |
 
 ## Working with Claude Code
